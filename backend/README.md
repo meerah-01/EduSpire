@@ -52,7 +52,7 @@ If the backend has no `package.json` yet, initialize it and install dependencies
 
 ```bash
 npm init -y
-npm install express pg dotenv bcrypt jsonwebtoken cors
+npm install express pg dotenv bcryptjs jsonwebtoken cors
 npm install --save-dev nodemon
 ```
 
